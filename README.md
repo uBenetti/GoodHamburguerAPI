@@ -9,7 +9,7 @@ Sistema de pedidos para a lanchonete Good Hamburger, feito em C# com ASP.NET Cor
 1. Necessita de ter o [.NET 10] instalado
 2. Clone o repositório e entre na pasta:
 ```bash
-git clone https://github.com/SEU_USUARIO/SEU_REPOSITORIO.git
+git clone https://github.com/uBenetti/GoodHamburguerAPI.git
 cd GoodHamburguer
 ```
 3. Rode a API:
